@@ -18,8 +18,8 @@ public class slidingwindow {
         int windowSum = maxSum;
 
         for (int right = k; right < n; right++) {
-            windowSum += arr[right];       // add new element
-            windowSum -= arr[right - k];   // remove old element
+            windowSum += arr[right];       // add right element
+            windowSum -= arr[right - k];   // remove left element
 
             maxSum = Math.max(maxSum, windowSum);
         }
