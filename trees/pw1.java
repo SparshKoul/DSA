@@ -111,6 +111,19 @@ public class pw1 {
         return Math.max(leftHeight, rightHeight) + 1;
     }
 
+    //cleaner implementaion of above  (same output )
+    public static int heightt(Node root) {
+        if (root == null) {
+              return -1;
+        }
+
+        int leftHeight = height(root.left);
+        int rightHeight = height(root.right);
+
+        return Math.max(leftHeight, rightHeight) + 1;
+    
+    }
+
 
 
     //height in terms of number of nodes in longest path , ie levels in tree]
